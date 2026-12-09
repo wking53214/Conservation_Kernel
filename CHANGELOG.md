@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- The optional `cns` extra pins CNS `v4.2.0` instead of `v4.1.0`; the pin test and the README follow. CNS 4.2.0 adds only an
+- The optional `cns` extra pins CNS `v4.4.0` (it moved from `v4.1.0` to `v4.2.0`, then `v4.3.0`, then `v4.4.0`); the pin test and the README follow. CNS 4.2.0 adds only an
   optional field on the seat `Evidence` record, which this package does not use. No code change.
 
 - `ConservationLedger.add_initial(..., admitted_at=...)` refuses a time earlier than any admission or verification time the
