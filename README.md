@@ -4,7 +4,9 @@ Independently testable **hostile baseline** for transformation conservation. It 
 
 Version 0.3.0, not yet tagged (`CHANGELOG.md` lists it under Unreleased). Stdlib only. Python 3.11 or later. Consumers install it by commit, not by tag.
 
-Status: experiment, hostile baseline. Last checked 2026-11-19 at commit `8ed1636` (reviewed 2026-11-15 at `cc42d3f`, 8 commits earlier). License: Apache-2.0.
+Status: experiment, hostile baseline. Last checked 2026-12-09 at commit `460b643` (reviewed 2026-11-15 at `cc42d3f`, 8 commits earlier). License: Apache-2.0.
+
+Contents: [Role Within ≡TACK](#role-within-tack), [1. Position in the spine](#1-position-in-the-spine), [2. How it works](#2-how-it-works), [3. Non-goals and known gaps](#3-non-goals-and-known-gaps), [4. Which doors write](#4-which-doors-write-and-what-protects-each), [5. Status and tests](#5-status-and-tests), [6. Interface](#6-interface), [7. Optional CNS connection](#7-optional-cns-connection), [Docs index](#docs-index).
 
 ## Role Within ≡TACK
 
@@ -121,8 +123,8 @@ Measured 2026-11-08 on Python 3.13, at main `00b0031`, from the repo root. The c
 |---|---|
 | Version | 0.3.0 (`pyproject.toml`, `__version__`, and `ConservationKernel.version`, which snapshots record as `kernel_version`). |
 | Tag and release | None. The changelog has no 0.2.0 or 0.3.0 heading. Tagging is the owner's decision. |
-| Tests, no CNS | `python3 -m pytest -q`: 285 passed, 4 skipped (connector tests skip without CNS) at `00b0031`. EXECUTED again 2026-11-15 at `cc42d3f`: 294 passed, 4 skipped. EXECUTED 2026-11-19 at `8ed1636`: 329 passed, 4 skipped. |
-| Tests, with CNS | 440 passed, 0 skipped. The CNS pin is `v4.4.0` (it was `v4.3.0` until 2026-12-02, and `v4.2.0` until 2026-11-29); EXECUTED 2026-11-27 against `v4.2.0` (Python 3.11, `CONSERVATION_KERNEL_REQUIRE_CNS=1`): 489 passed, 0 skipped. EXECUTED 2026-11-19 at `8ed1636` with CNS 4.0.0: 488 passed, 0 skipped. |
+| Tests, no CNS | `python3 -m pytest -q`: 285 passed, 4 skipped (connector tests skip without CNS) at `00b0031`. EXECUTED again 2026-11-15 at `cc42d3f`: 294 passed, 4 skipped. EXECUTED 2026-11-19 at `8ed1636`: 329 passed, 4 skipped. EXECUTED 2026-12-09 at `460b643` (Python 3.13): 330 passed, 4 skipped. |
+| Tests, with CNS | 489 passed, 0 skipped (EXECUTED 2026-12-09 at `460b643`, Python 3.13, CNS `v4.4.0`, `CONSERVATION_KERNEL_REQUIRE_CNS=1`). The CNS pin is `v4.4.0` (it was `v4.3.0` until 2026-12-02, and `v4.2.0` until 2026-11-29); EXECUTED 2026-11-27 against `v4.2.0` (Python 3.11, `CONSERVATION_KERNEL_REQUIRE_CNS=1`): 489 passed, 0 skipped. EXECUTED 2026-11-19 at `8ed1636` with CNS 4.0.0: 488 passed, 0 skipped. |
 | CI on main | Green on `a03f237` (2026-11-10): four jobs on Python 3.11 and 3.12. `test` runs the suite, the experiment and ruff with only the dev extra installed, so connector tests skip. `cns` installs the CNS extra and sets `CONSERVATION_KERNEL_REQUIRE_CNS=1`, so connector tests must run and a missing CNS fails the job. The test counts in section 5 were measured at `00b0031` and re-confirmed at `a03f237`. |
 
 A passing suite shows the tested behaviors hold. It is not universal security. The suite must run from the repo root. `test_experiment.py` reads a relative path and fails from any other directory.
@@ -143,6 +145,22 @@ from conservation_kernel import ConservationKernel, VerificationResult
 ```
 
 The core public API is `conservation_kernel.__all__`. `conservation_kernel.cns_connector` is a separate, optional interface, documented in section 7. Everything else is internal.
+
+Public names in `__all__`: `ConservationKernel`, `ConservationLedger`, `IndependentVerifier`, `EvidenceRegistry`, `HmacSigner`, `Signer`; the model types `Artifact`, `Proposition`, `Actor`, `FunctionalContract`, `TemporalMetadata`, `Uncertainty`; the event types `AuthorizationEvent`, `DeclaredChange`, `DelegationEvent`, `EvidenceRecord`, `RevocationEvent`, `TransformationRecord`; the result types `VerificationResult`, `ObservedChange`, `Violation`; and the enums. The kernel constructor takes keyword arguments only: `registry`, `verifier`, `ledger`, `root_guard`, `clock`, `evidence_guard`, and the opt-outs `allow_unguarded_roots`, `allow_unguarded_evidence` and `allow_untrusted_humans`, plus `refuse_inactive_root_evidence` and `require_content_bound`.
+
+Quickstart (EXECUTED 2026-12-09 at `460b643`, Python 3.13; run from the repo root with `PYTHONPATH=src`). It uses the packaged demo data and turns the guards off, so it shows the call order and nothing about enforcement. A deployment passes a `root_guard` and an `evidence_guard` instead (section 4).
+
+```python
+from conservation_kernel import ConservationKernel
+from conservation_kernel.experiments import build_ground_truth, legitimate_transformation
+
+artifact, registry = build_ground_truth()
+kernel = ConservationKernel(registry=registry, allow_unguarded_roots=True, allow_unguarded_evidence=True)
+kernel.register_root(artifact)
+output, record = legitimate_transformation(artifact, 1)
+result = kernel.submit(artifact, output, record)
+print(result.status, result.accepted)   # PASS_WITH_DECLARED_TRANSFORMATION True
+```
 
 ## 7. Optional CNS connection
 
@@ -178,5 +196,9 @@ Limits of the connector:
 - `cns_chain(...).complete()` is `False` by design. The two gates judge different candidates, so run `CnsRootAdmissionGate` on its own, on a root artifact.
 
 CI covers CNS in two jobs. The `test` job installs only `.[dev]`, so the connector tests skip there. The `cns` job installs the extra and requires CNS, so those tests run and cannot skip silently. To run them locally, install the extra first.
+
+## Docs index
+
+The `docs/` folder holds: `MODEL.md` (the artifact and proposition model), `INVARIANTS.md`, `THREAT_MODEL.md`, `LIMITATIONS.md`, `GATEWAY.md` (the transport and gateway boundary), `EXPERIMENT.md` (the first experiment), `HOSTILE_REVIEW.md`, `REPORT.md` (the hostile implementation report) and `ARCHITECTURE_ASSESSMENT.md`. The versioned change list is `CHANGELOG.md`.
 
 Maintainer: William N. King.
