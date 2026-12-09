@@ -6,6 +6,8 @@ Version 0.3.0, not yet tagged (`CHANGELOG.md` lists it under Unreleased). Stdlib
 
 Status: experiment, hostile baseline. Last checked 2026-12-09 at commit `460b643` (reviewed 2026-11-15 at `cc42d3f`, 8 commits earlier). License: Apache-2.0.
 
+Contents: [Role Within ≡TACK](#role-within-tack), [1. Position in the spine](#1-position-in-the-spine), [2. How it works](#2-how-it-works), [3. Non-goals and known gaps](#3-non-goals-and-known-gaps), [4. Which doors write](#4-which-doors-write-and-what-protects-each), [5. Status and tests](#5-status-and-tests), [6. Interface](#6-interface), [7. Optional CNS connection](#7-optional-cns-connection), [Docs index](#docs-index).
+
 ## Role Within ≡TACK
 
 - **What it is.** A stdlib-only library that checks whether a transformation preserved protected epistemic and provenance distinctions. A verifier recomputes the observed changes and returns PASS, PASS_WITH_DECLARED_TRANSFORMATION, REJECT or UNVERIFIABLE.
@@ -144,6 +146,22 @@ from conservation_kernel import ConservationKernel, VerificationResult
 
 The core public API is `conservation_kernel.__all__`. `conservation_kernel.cns_connector` is a separate, optional interface, documented in section 7. Everything else is internal.
 
+Public names in `__all__`: `ConservationKernel`, `ConservationLedger`, `IndependentVerifier`, `EvidenceRegistry`, `HmacSigner`, `Signer`; the model types `Artifact`, `Proposition`, `Actor`, `FunctionalContract`, `TemporalMetadata`, `Uncertainty`; the event types `AuthorizationEvent`, `DeclaredChange`, `DelegationEvent`, `EvidenceRecord`, `RevocationEvent`, `TransformationRecord`; the result types `VerificationResult`, `ObservedChange`, `Violation`; and the enums. The kernel constructor takes keyword arguments only: `registry`, `verifier`, `ledger`, `root_guard`, `clock`, `evidence_guard`, and the opt-outs `allow_unguarded_roots`, `allow_unguarded_evidence` and `allow_untrusted_humans`, plus `refuse_inactive_root_evidence` and `require_content_bound`.
+
+Quickstart (EXECUTED 2026-12-09 at `460b643`, Python 3.13; run from the repo root with `PYTHONPATH=src`). It uses the packaged demo data and turns the guards off, so it shows the call order and nothing about enforcement. A deployment passes a `root_guard` and an `evidence_guard` instead (section 4).
+
+```python
+from conservation_kernel import ConservationKernel
+from conservation_kernel.experiments import build_ground_truth, legitimate_transformation
+
+artifact, registry = build_ground_truth()
+kernel = ConservationKernel(registry=registry, allow_unguarded_roots=True, allow_unguarded_evidence=True)
+kernel.register_root(artifact)
+output, record = legitimate_transformation(artifact, 1)
+result = kernel.submit(artifact, output, record)
+print(result.status, result.accepted)   # PASS_WITH_DECLARED_TRANSFORMATION True
+```
+
 ## 7. Optional CNS connection
 
 The kernel stands alone. Nothing in `kernel.py`, `verifier.py` or `ledger.py` imports CNS. `conservation_kernel.cns_connector` loads `cns.gate` only when it is used, and it expresses the kernel's verdicts as CNS gate results. The kernel's own behavior does not change.
@@ -178,5 +196,9 @@ Limits of the connector:
 - `cns_chain(...).complete()` is `False` by design. The two gates judge different candidates, so run `CnsRootAdmissionGate` on its own, on a root artifact.
 
 CI covers CNS in two jobs. The `test` job installs only `.[dev]`, so the connector tests skip there. The `cns` job installs the extra and requires CNS, so those tests run and cannot skip silently. To run them locally, install the extra first.
+
+## Docs index
+
+The `docs/` folder holds: `MODEL.md` (the artifact and proposition model), `INVARIANTS.md`, `THREAT_MODEL.md`, `LIMITATIONS.md`, `GATEWAY.md` (the transport and gateway boundary), `EXPERIMENT.md` (the first experiment), `HOSTILE_REVIEW.md`, `REPORT.md` (the hostile implementation report) and `ARCHITECTURE_ASSESSMENT.md`. The versioned change list is `CHANGELOG.md`.
 
 Maintainer: William N. King.
