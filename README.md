@@ -15,7 +15,7 @@ Contents: [Role Within ≡TACK](#role-within-tack), [1. Position in the spine](#
 - **What it contributes.** The third stage of the evidence spine: it judges a root artifact before it becomes ancestry.
 - **What it does not own.** Truth, policy permission, issuing authorizations, executing anything, durable custody, key custody, or preventing a caller that skips it. Evaluation here is not enforcement: a downstream system that never calls `submit` is not stopped.
 - **Depends on.** Python standard library only. CNS is optional (section 7).
-- **Depended on by.** Pinned by commit, checked 2026-12-10 on each repo's main: sentinel_os, observe-perceive, GEMS and Spine (pins in section 3). All four pins are later than the guard changes of 2026-10-29 (root and evidence guards required). CNS's `chains` workflow also runs this repo's `main`, unpinned (next item). A caller can still skip the kernel's check; section 3 names how sentinel_os does.
+- **Depended on by.** Pinned by commit, checked 2026-12-10 on each repo's main: sentinel_os, observe-perceive, GEMS and Spine (pins in section 3). All four pins are later than the guard changes of 2026-10-29 and 2026-10-30 (root and evidence guards required). CNS's `chains` workflow also runs this repo's `main`, unpinned (next item). A caller can still skip the kernel's check; section 3 names how sentinel_os does.
 - **Verified versus declared.** The five-repo chain below is a design order. A CNS script measured the link end to end on 2026-11-08 at older commits. CNS's scheduled `chains` workflow now runs that script, `chains/evidence_spine.py`, against this repo's `main` with no pinned commit: run 48386342936 on 2026-12-09 checked out `460b643` and passed (VERIFIED from the job log). Re-run 2026-11-16 at each repo's main (CNS `c84ef8c`, which is v4.1.0 and not the v4.0.0 pin; HERALD `75c17ef`; TIE `9d3ad38`; this repo `cc42d3f`; Governance_Gateway `5dead3c`; CCC `2379de8`): 56 checks passed, none failed, three gaps recorded by the script (EXECUTED). That run needed UAI-2 (`cns_interop`) on the path as well; with only the five repos the script stops at an import error (EXECUTED). Treat links other than the ones your own run shows as declared.
 - **Governance and control design.** Authority stays outside the kernel: registries, guards and the clock are supplied by the deployer, and the kernel's verdict is evidence for a gate, not a grant.
 
@@ -64,7 +64,7 @@ INPUT ARTIFACT + DECLARED CHANGE + OBSERVED EFFECTS + EVIDENCE/AUTH REGISTRY
 - **AuthorizationEvent.** Checked, not issued. Authorizations can carry a validity window, be ended by a revocation from that moment forward, or be delegated within listed subjects and change kinds (re-delegation only narrower, at most 3 links). All of this is judged against the kernel's clock.
 - **Proposition conditions.** Dropping or rewording a condition, or deriving a proposition that leaves out a parent's condition, needs a human `SCOPE_WIDENING` authorization. A summary must not turn a conditional claim into an absolute one.
 - **ConservationLedger.** Append-only by API, in memory. SHA-256 detects inconsistency on recompute. It is not a tamper-proof durable store.
-- **ConservationKernel façade.** `register_root` → `submit` → `reconstruct`. From 0.3.0 a snapshot can be signed (`signing.py`, HMAC-SHA256) when a signer is passed to `save`; without one, `save` writes it unsigned.
+- **ConservationKernel façade.** `register_root` → `submit` → `reconstruct`. From 0.3.0 a snapshot can be signed when a signer is passed to `save` (`signing.py` ships one, `HmacSigner`, HMAC-SHA256); without one, `save` writes it unsigned.
 - **Hostile corpus.** `tests/test_attack_NN_*.py` covers cross-subject authorization, recursive self-verification, provenance forgery, evidence-subject binding, human-origin reclassification, evidence deactivation, and evidence addition binding. Attack #13 (historical-content mutation) is a deferred design decision.
 
 Natural-language equivalence is **unverifiable** when content changes. `PASS_WITH_DECLARED_TRANSFORMATION` means envelope invariants survived. It does not mean a summary kept every nuance.
@@ -84,7 +84,7 @@ Does **not**:
 - judge truth, usefulness, or policy permission;
 - issue authorizations (it enforces the lifecycle of what is registered, not who should hold a grant);
 - execute anything;
-- provide KMS/HSM, non-repudiation, or a grant protocol. Snapshot signatures show authenticity under a deployed key only, and the signer is symmetric (HMAC), so anyone holding the key, a verifier included, can produce a valid signature;
+- provide KMS/HSM, non-repudiation, or a grant protocol. Snapshot signatures show authenticity under a deployed key only, and the shipped signer, `HmacSigner`, is symmetric, so anyone holding the key, a verifier included, can produce a valid signature;
 - crypto-shred (canonical fields are hashed in the clear);
 - replace Gateway admission, PERCEIVE gates, or sentinel_os Postgres custody.
 
