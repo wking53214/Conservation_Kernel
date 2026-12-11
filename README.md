@@ -15,8 +15,8 @@ Contents: [Role Within ≡TACK](#role-within-tack), [1. Position in the spine](#
 - **What it contributes.** The third stage of the evidence spine: it judges a root artifact before it becomes ancestry.
 - **What it does not own.** Truth, policy permission, issuing authorizations, executing anything, durable custody, key custody, or preventing a caller that skips it. Evaluation here is not enforcement: a downstream system that never calls `submit` is not stopped.
 - **Depends on.** Python standard library only. CNS is optional (section 7).
-- **Depended on by.** Declared: observe-perceive, sentinel_os and GEMS pin it by commit (section 3, dated 2026-11-08). Phase 0 reported that the guard changes (root and evidence guards required, 2026-10-29) break tests in several consumers pinned before them. Not re-checked here.
-- **Verified versus declared.** The five-repo chain below is a design order. The only link measured end to end was by a CNS script on 2026-11-08 at older commits; Phase 0 reported that the same script fails at current commits (REPORTED). Re-run 2026-11-16 at each repo's main (CNS `c84ef8c`, which is v4.1.0 and not the v4.0.0 pin; HERALD `75c17ef`; TIE `9d3ad38`; this repo `cc42d3f`; Governance_Gateway `5dead3c`; CCC `2379de8`): 56 checks passed, none failed, three gaps recorded by the script (EXECUTED). That run needed UAI-2 (`cns_interop`) on the path as well; with only the five repos the script stops at an import error (EXECUTED). Treat links other than the ones your own run shows as declared.
+- **Depended on by.** Pinned by commit, checked 2026-12-10 on each repo's main: sentinel_os, observe-perceive, GEMS and Spine (pins in section 3). All four pins are later than the guard changes of 2026-10-29 and 2026-10-30 (root and evidence guards required). CNS's `chains` workflow also runs this repo's `main`, unpinned (next item). A caller can still skip the kernel's check; section 3 names how sentinel_os does.
+- **Verified versus declared.** The five-repo chain below is a design order. A CNS script measured the link end to end on 2026-11-08 at older commits. CNS's scheduled `chains` workflow now runs that script, `chains/evidence_spine.py`, against this repo's `main` with no pinned commit: run 48386342936 on 2026-12-09 checked out `460b643` and passed (VERIFIED from the job log). Re-run 2026-11-16 at each repo's main (CNS `c84ef8c`, which is v4.1.0 and not the v4.0.0 pin; HERALD `75c17ef`; TIE `9d3ad38`; this repo `cc42d3f`; Governance_Gateway `5dead3c`; CCC `2379de8`): 56 checks passed, none failed, three gaps recorded by the script (EXECUTED). That run needed UAI-2 (`cns_interop`) on the path as well; with only the five repos the script stops at an import error (EXECUTED). Treat links other than the ones your own run shows as declared.
 - **Governance and control design.** Authority stays outside the kernel: registries, guards and the clock are supplied by the deployer, and the kernel's verdict is evidence for a gate, not a grant.
 
 ## 1. Position in the spine
@@ -36,7 +36,7 @@ HERALD ──signed export──> TIE ──evidence──> Conservation_Kernel 
 - **Governance_Gateway** judges the artifact at its admission door.
 - **CCC** judges the attempt to ingest into its store.
 
-The arrows are a design order, not shipped wiring. None of the five repositories ships the step from TIE evidence to a kernel root, or the step from a kernel root to a Gateway artifact. The CNS script `chains/evidence_spine.py` writes both steps itself and says so in its own header (INSPECTED 2026-11-16). The three middle hand-offs are also shipped as library functions in the Spine repository (`spine.evidence`, `spine.door`, `spine.ccc`). Spine passes its own 41 tests at its pinned versions and has no running service (EXECUTED 2026-11-19 at Spine `7717f12`); it pins this repo at `cc42d3f`, 8 commits behind main.
+The arrows are a design order, not shipped wiring. None of the five repositories ships the step from TIE evidence to a kernel root, or the step from a kernel root to a Gateway artifact. The CNS script `chains/evidence_spine.py` writes both steps itself and says so in its own header (INSPECTED 2026-11-16). The three middle hand-offs are also shipped as library functions in the Spine repository (`spine.evidence`, `spine.door`, `spine.ccc`). Spine passes its own 41 tests at its pinned versions and has no running service (EXECUTED 2026-11-19 at Spine `7717f12`); it pins this repo at `32e6a19`, 11 commits behind main `0fe2c6e` (checked 2026-12-10).
 
 Wider pipeline (described by sentinel_os; an order, not an import chain): the kernel sits after the policy decision and before trusted downstream use or execution (`Admission → Observe/Keys → Locks → PERCEIVE → Decision → Conservation → Execution → Custody`).
 
@@ -46,7 +46,7 @@ Cross-repo wiring was checked against cloned source on 2026-11-08. The CNS spine
 
 ## Where this fits
 
-The kernel is shared infrastructure inside ≡TACK, the whole library of repos (it is not STACK-kernel, which is one separate repo). Other repos depend on it by pinned commit: observe-perceive, sentinel_os and GEMS. CNS, the cross-cutting layer, connects to it through an optional two-way link (section 7). In this README, "spine" means the five-repo evidence chain above.
+The kernel is shared infrastructure inside ≡TACK, the whole library of repos (it is not STACK-kernel, which is one separate repo). Other repos depend on it by pinned commit: observe-perceive, sentinel_os, GEMS and Spine. CNS's `chains` workflow runs it unpinned. CNS, the cross-cutting layer, connects to it through an optional two-way link (section 7). In this README, "spine" means the five-repo evidence chain above.
 
 ## 2. How it works
 
@@ -64,7 +64,7 @@ INPUT ARTIFACT + DECLARED CHANGE + OBSERVED EFFECTS + EVIDENCE/AUTH REGISTRY
 - **AuthorizationEvent.** Checked, not issued. Authorizations can carry a validity window, be ended by a revocation from that moment forward, or be delegated within listed subjects and change kinds (re-delegation only narrower, at most 3 links). All of this is judged against the kernel's clock.
 - **Proposition conditions.** Dropping or rewording a condition, or deriving a proposition that leaves out a parent's condition, needs a human `SCOPE_WIDENING` authorization. A summary must not turn a conditional claim into an absolute one.
 - **ConservationLedger.** Append-only by API, in memory. SHA-256 detects inconsistency on recompute. It is not a tamper-proof durable store.
-- **ConservationKernel façade.** `register_root` → `submit` → `reconstruct`. Snapshots are signed from 0.3.0 (`signing.py`).
+- **ConservationKernel façade.** `register_root` → `submit` → `reconstruct`. From 0.3.0 a snapshot can be signed when a signer is passed to `save` (`signing.py` ships one, `HmacSigner`, HMAC-SHA256); without one, `save` writes it unsigned.
 - **Hostile corpus.** `tests/test_attack_NN_*.py` covers cross-subject authorization, recursive self-verification, provenance forgery, evidence-subject binding, human-origin reclassification, evidence deactivation, and evidence addition binding. Attack #13 (historical-content mutation) is a deferred design decision.
 
 Natural-language equivalence is **unverifiable** when content changes. `PASS_WITH_DECLARED_TRANSFORMATION` means envelope invariants survived. It does not mean a summary kept every nuance.
@@ -84,7 +84,7 @@ Does **not**:
 - judge truth, usefulness, or policy permission;
 - issue authorizations (it enforces the lifecycle of what is registered, not who should hold a grant);
 - execute anything;
-- provide KMS/HSM, non-repudiation, or a grant protocol. Snapshot signatures show authenticity under a deployed key only;
+- provide KMS/HSM, non-repudiation, or a grant protocol. Snapshot signatures show authenticity under a deployed key only, and the shipped signer, `HmacSigner`, is symmetric, so anyone holding the key, a verifier included, can produce a valid signature;
 - crypto-shred (canonical fields are hashed in the clear);
 - replace Gateway admission, PERCEIVE gates, or sentinel_os Postgres custody.
 
@@ -97,7 +97,8 @@ Known gaps:
 | Clock | Windows and revocations are only as good as the clock given to the kernel. A stale registry snapshot still honours a revoked grant. |
 | NL equivalence | Explicitly unverified. |
 | Vocabulary drift | The Gateway's epistemic enum differs from this one. Adapters must map. |
-| Consumer pins | On 2026-11-08, observe-perceive's main pins commit `4e7c0d9`. sentinel_os pins commit `7b08c79` in `sentinel_os/sentinel_os/requirements.txt` (not in its top-level files); GEMS CI pins `570c2c7`. Do not move the default branch without re-running those suites. |
+| Consumer pins | Checked 2026-12-10 against this repo's main `0fe2c6e`: sentinel_os pins `cc42d3f` (25 commits behind) in `sentinel_os/requirements.txt` (not in its top-level files); observe-perceive pins `22764a4` (9 behind) in `pyproject.toml` and `requirements-demo.txt`; GEMS pins `cc42d3f` (25 behind) in `pyproject.toml` and its CI; Spine pins `32e6a19` (11 behind) in `pyproject.toml`. CNS's `chains` workflow checks out `main` unpinned, so a change to the default branch reaches it without any pin moving. Do not move the default branch without re-running those suites. |
+| Caller bypasses | This repo cannot make a caller run its check. In sentinel_os (main `f7e81e9`, checked 2026-12-10): `sentinel_os/governance/ledger_postgres.py` writes a governance decision that arrives without its episode, with no conservation check, when `ICEBERG_LEDGER_CONSERVATION_DEV_OVERRIDE` is set (it warns on stderr; the check reads only that variable); and `sentinel_os/conservation/boundary.py` builds the kernel with `allow_unguarded_roots=True` when it is given no observed events. |
 | Scale | Single-process verifier. No Raft, no multi-region. |
 
 ## 4. Which doors write, and what protects each
@@ -105,7 +106,7 @@ Known gaps:
 | Door | Protection |
 |---|---|
 | `register_root`, `ledger.add_initial` | A root guard must answer exactly `True`. On a ledger the kernel owns, the kernel's `admit_root` also runs. A kernel refuses to be built without a root guard unless `allow_unguarded_roots=True`. |
-| `ledger.commit` | Takes only a result the verifier produced for this record and output (its proof). A hand-written or edited result is refused. |
+| `ledger.commit` | Takes only a result the verifier produced for this record and output (its proof). A hand-written or edited result is refused. The proof is an HMAC under a random key held by this process only (`result.py`): it guards misuse of the public API, not code in the same process, and it does not survive a snapshot. |
 | `ConservationKernel.submit` | The verifier decides. Any caller may submit. An input sharing an id with a ledger artifact must be that artifact. |
 | `registry.add_authorization`, `add_delegation`, `revoke` | `add_authorization` and `add_delegation` accept only a human in `trusted_humans`; `revoke` checks it when the deployer sets it. With `trusted_humans` unset, authorizations and delegations are refused (`InvalidEvent`) unless `allow_untrusted_humans=True` says that any actor labelled human is acceptable. An authorization with a `subject_digest` counts only for that proposition. |
 | `registry.add_evidence` | With an `evidence_guard`, a record is added only if the guard answers exactly `True`. Snapshot-restored evidence goes through the guard too. A kernel refuses to be built without one unless `allow_unguarded_evidence=True`. A bare `EvidenceRegistry` takes any caller's evidence. |
@@ -125,7 +126,7 @@ Measured 2026-11-08 on Python 3.13, at main `00b0031`, from the repo root. The c
 | Tag and release | None. The changelog has no 0.2.0 or 0.3.0 heading. Tagging is the owner's decision. |
 | Tests, no CNS | `python3 -m pytest -q`: 285 passed, 4 skipped (connector tests skip without CNS) at `00b0031`. EXECUTED again 2026-11-15 at `cc42d3f`: 294 passed, 4 skipped. EXECUTED 2026-11-19 at `8ed1636`: 329 passed, 4 skipped. EXECUTED 2026-12-09 at `460b643` (Python 3.13): 330 passed, 4 skipped. |
 | Tests, with CNS | 489 passed, 0 skipped (EXECUTED 2026-12-09 at `460b643`, Python 3.13, CNS `v4.4.0`, `CONSERVATION_KERNEL_REQUIRE_CNS=1`). The CNS pin is `v4.4.0` (it was `v4.3.0` until 2026-12-02, and `v4.2.0` until 2026-11-29); EXECUTED 2026-11-27 against `v4.2.0` (Python 3.11, `CONSERVATION_KERNEL_REQUIRE_CNS=1`): 489 passed, 0 skipped. EXECUTED 2026-11-19 at `8ed1636` with CNS 4.0.0: 488 passed, 0 skipped. |
-| CI on main | Green on `a03f237` (2026-11-10): four jobs on Python 3.11 and 3.12. `test` runs the suite, the experiment and ruff with only the dev extra installed, so connector tests skip. `cns` installs the CNS extra and sets `CONSERVATION_KERNEL_REQUIRE_CNS=1`, so connector tests must run and a missing CNS fails the job. The test counts in section 5 were measured at `00b0031` and re-confirmed at `a03f237`. |
+| CI on main | Green on `0fe2c6e` (workflow run 48410188466, 2026-12-09): four jobs on Python 3.11 and 3.12; the logs show 330 passed, 4 skipped in each `test` job and 489 passed in each `cns` job. Earlier green on `460b643` (run 46951754929) and `a03f237` (2026-11-10). `test` runs the suite, the experiment and ruff with only the dev extra installed, so connector tests skip. `cns` installs the CNS extra and sets `CONSERVATION_KERNEL_REQUIRE_CNS=1`, so connector tests must run and a missing CNS fails the job. The test counts in section 5 were measured at `00b0031` and re-confirmed at `a03f237`. |
 
 A passing suite shows the tested behaviors hold. It is not universal security. The suite must run from the repo root. `test_experiment.py` reads a relative path and fails from any other directory.
 
