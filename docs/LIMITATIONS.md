@@ -6,6 +6,10 @@ Natural-language equivalence remains unverified whenever content changes.
 The `PASS_WITH_DECLARED_TRANSFORMATION` result means the envelope invariants
 survived; it does not mean a summary preserved every semantic nuance.
 
+A new claim needs no support of its own when one parent already claims some. The
+kernel does not judge whether that parent is relevant, so naming an unrelated
+supported claim as a second parent satisfies the rule.
+
 The in-memory ledger is append-only by API but is not a tamper-proof durable
 ledger. SHA-256 catches accidental or inconsistent changes when records are
 recomputed; it does not authenticate an actor or prevent a privileged process

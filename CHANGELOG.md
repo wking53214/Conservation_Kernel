@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- **Breaking:** an unsupported claim can no longer reach `INFERENCE` or `ESTIMATED` by a detour. Only `UNKNOWN ->
+  INFERENCE` was checked, so `UNKNOWN -> ESTIMATED -> INFERENCE` was accepted with no evidence and no approval (measured
+  2026-12-17), and so was deriving a new `INFERENCE` from an `UNKNOWN` parent. Entering either status from `UNKNOWN`,
+  `CONFLICTED`, `SIMULATED`, `ASSUMPTION`, `RECOMMENDATION` or `DECISION` now needs active support about the claim or a
+  parent (`INFERENCE_WITHOUT_SUPPORT`, or the new code `ESTIMATE_WITHOUT_SUPPORT`), and `INFERENCE` needs a named
+  method. A new claim with at least one supported parent is unchanged. Moving between `INFERENCE` and `ESTIMATED`, and
+  claiming less, stay free. `FACT` and `OBSERVATION` were never reachable this way. **Restoring:** a snapshot that holds
+  a transformation the old rule accepted and this one refuses fails to load with `SnapshotIntegrityError` while
+  `reverify` is on (the default).
+
 - The optional `cns` extra pins CNS `v4.4.0` (it moved from `v4.1.0` to `v4.2.0`, then `v4.3.0`, then `v4.4.0`); the pin test and the README follow. CNS 4.2.0 adds only an
   optional field on the seat `Evidence` record, which this package does not use. No code change.
 
