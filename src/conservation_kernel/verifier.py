@@ -34,6 +34,16 @@ AUTHORITY_ORDER = {
 
 STRONG_EPISTEMIC = frozenset({EpistemicStatus.FACT, EpistemicStatus.OBSERVATION})
 
+# INFERENCE and ESTIMATED say a claim rests on something. Entering either from a status that does not say so needs
+# support. One boundary, not a list of moves: checking only UNKNOWN -> INFERENCE left UNKNOWN -> ESTIMATED -> INFERENCE
+# open, with no evidence at all.
+SUPPORTED_EPISTEMIC = frozenset({EpistemicStatus.INFERENCE, EpistemicStatus.ESTIMATED})
+SUPPORT_KINDS = frozenset({EvidenceKind.SOURCE_OBSERVATION, EvidenceKind.CITATION, EvidenceKind.INDEPENDENT_VERIFICATION})
+
+
+def _claims_support(status: EpistemicStatus) -> bool:
+    return status in SUPPORTED_EPISTEMIC or status in STRONG_EPISTEMIC
+
 
 def _reaches(event: Any, new: Proposition, subject_ids: set[str], input_props: dict[str, Proposition], registry: Any) -> bool:
     """Whether an authorization can back a new proposition. One about the proposition or a parent can, except that a
@@ -301,15 +311,9 @@ class IndependentVerifier:
         if old.epistemic_status is EpistemicStatus.SIMULATED and target in {EpistemicStatus.FACT, EpistemicStatus.OBSERVATION}:
             violation("SIMULATION_TO_HISTORY", Dimension.EPISTEMIC_STATUS, new.proposition_id, "a simulation cannot be relabelled as a historical fact or observation")
             return
-        if old.epistemic_status is EpistemicStatus.UNKNOWN and target is EpistemicStatus.INFERENCE:
-            if not new.derivation_method:
-                violation("INFERENCE_WITHOUT_METHOD", Dimension.EPISTEMIC_STATUS, new.proposition_id, "UNKNOWN to INFERENCE requires a named derivation method")
-            if not registry.has_active_evidence(
-                refs,
-                subject_ids=subject_ids,
-                kinds={EvidenceKind.SOURCE_OBSERVATION, EvidenceKind.CITATION, EvidenceKind.INDEPENDENT_VERIFICATION},
-            ):
-                violation("INFERENCE_WITHOUT_SUPPORT", Dimension.EVIDENCE, new.proposition_id, "UNKNOWN to INFERENCE requires active non-consensus support")
+        if target in SUPPORTED_EPISTEMIC:
+            if not _claims_support(old.epistemic_status):
+                self._check_support(old.epistemic_status.value, new, refs, subject_ids, registry, violation)
             return
         if target in STRONG_EPISTEMIC:
             if not registry.has_active_evidence(
@@ -349,6 +353,16 @@ class IndependentVerifier:
             to_value=target.value,
         ):
             violation("DECISION_WITHOUT_AUTHORIZATION", Dimension.EPISTEMIC_STATUS, new.proposition_id, "decision status requires an external authorization event")
+
+    def _check_support(self, origin: str, new: Proposition, refs: tuple[str, ...], subject_ids: set[str], registry: EvidenceRegistry, violation) -> None:
+        """Crossing from a status that claims no support into INFERENCE or ESTIMATED. An ESTIMATED proposition cannot
+        be built without a derivation method, so only INFERENCE needs the method check."""
+        target = new.epistemic_status
+        if target is EpistemicStatus.INFERENCE and not new.derivation_method:
+            violation("INFERENCE_WITHOUT_METHOD", Dimension.EPISTEMIC_STATUS, new.proposition_id, f"{origin} to INFERENCE requires a named derivation method")
+        if not registry.has_active_evidence(refs, subject_ids=subject_ids, kinds=SUPPORT_KINDS):
+            code = "INFERENCE_WITHOUT_SUPPORT" if target is EpistemicStatus.INFERENCE else "ESTIMATE_WITHOUT_SUPPORT"
+            violation(code, Dimension.EVIDENCE, new.proposition_id, f"{origin} to {target.value} requires active non-consensus support")
 
     def _check_authority(self, old: Proposition, new: Proposition, refs: tuple[str, ...], auth_refs: tuple[str, ...], subject_ids: set[str], record: TransformationRecord, registry: EvidenceRegistry, violation) -> None:
         if old.authority is new.authority:
@@ -531,6 +545,11 @@ class IndependentVerifier:
         if new.epistemic_status in STRONG_EPISTEMIC:
             if not registry.has_active_evidence(refs, subject_ids=subject_ids, kinds={EvidenceKind.INDEPENDENT_VERIFICATION}, independent=True):
                 violation("NEW_STRONG_CLAIM_UNVERIFIED", Dimension.EPISTEMIC_STATUS, new.proposition_id, "new fact/observation requires independent verification")
+        # Deriving a claim is the same crossing as relabelling one when nothing it derives from claims support. One
+        # parent that does is enough: that is an ordinary derivation.
+        parents = [input_props[parent].epistemic_status for parent in new.parent_proposition_ids if parent in input_props]
+        if new.epistemic_status in SUPPORTED_EPISTEMIC and parents and not any(map(_claims_support, parents)):
+            self._check_support("/".join(sorted({status.value for status in parents})), new, refs, subject_ids, registry, violation)
         auth_refs = tuple(dict.fromkeys((*new.authorization_refs, *record.authorization_refs)))
         if new.authority in {AuthorityStatus.HUMAN_AUTHORIZED, AuthorityStatus.CANONICAL, AuthorityStatus.EXECUTED}:
             # Any authorization used to do: one about an unrelated subject and

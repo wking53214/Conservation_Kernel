@@ -12,8 +12,11 @@
 6. Machine output can become `HUMAN_ADOPTED_MACHINE_OUTPUT` only through an
    external human adoption authorization.
 7. `RECOMMENDATION -> DECISION` requires a matching human authorization.
-8. `UNKNOWN -> INFERENCE` requires a named derivation and active non-consensus
-   support.
+8. Entering `INFERENCE` or `ESTIMATED` from a status that claims no support
+   (`UNKNOWN`, `CONFLICTED`, `SIMULATED`, `ASSUMPTION`, `RECOMMENDATION`,
+   `DECISION`) requires active non-consensus support, and `INFERENCE` also
+   requires a named derivation. The same holds for a new claim when none of its
+   parents claims support.
 9. `ESTIMATED`, `INFERENCE`, or `CONFLICTED` cannot become `FACT` or
    `OBSERVATION` without independent verification; strong promotions also
    require human authorization where applicable.
@@ -48,4 +51,5 @@
 22. Root admission and evidence registration require their guards to answer
    exactly `True`. A kernel without a guard must opt out explicitly.
 
-Items 17 to 22 were added to match the current code. Items 1 to 16 are unchanged.
+Items 17 to 22 were added to match the current code. Item 8 was widened on
+2026-12-17; the rest of items 1 to 16 are unchanged.
