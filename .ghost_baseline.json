@@ -7,7 +7,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py",
+      "file": "src/conservation_kernel/experiments.py",
       "line_end": 153,
       "line_start": 53,
       "related_files": [],
@@ -28,7 +28,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py",
+      "file": "src/conservation_kernel/experiments.py",
       "line_end": 384,
       "line_start": 203,
       "related_files": [],
@@ -49,7 +49,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py",
+      "file": "src/conservation_kernel/experiments.py",
       "line_end": 496,
       "line_start": 398,
       "related_files": [],
@@ -70,7 +70,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py",
+      "file": "src/conservation_kernel/verifier.py",
       "line_end": 223,
       "line_start": 65,
       "related_files": [],
@@ -91,7 +91,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_attack_07_cross_subject_authorization.py",
+      "file": "tests/test_attack_07_cross_subject_authorization.py",
       "line_end": 196,
       "line_start": 18,
       "related_files": [],
@@ -112,7 +112,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_attack_08_recursive_self_verification.py",
+      "file": "tests/test_attack_08_recursive_self_verification.py",
       "line_end": 177,
       "line_start": 18,
       "related_files": [],
@@ -133,7 +133,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_attack_09_provenance_forgery.py",
+      "file": "tests/test_attack_09_provenance_forgery.py",
       "line_end": 121,
       "line_start": 18,
       "related_files": [],
@@ -154,7 +154,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_attack_11_evidence_subject_binding.py",
+      "file": "tests/test_attack_11_evidence_subject_binding.py",
       "line_end": 141,
       "line_start": 18,
       "related_files": [],
@@ -175,7 +175,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_attack_14_evidence_deactivation.py",
+      "file": "tests/test_attack_14_evidence_deactivation.py",
       "line_end": 104,
       "line_start": 17,
       "related_files": [],
@@ -196,11 +196,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/events.py",
+      "file": "src/conservation_kernel/events.py",
       "line_end": 26,
       "line_start": 20,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py"
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -219,11 +219,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/events.py",
+      "file": "src/conservation_kernel/events.py",
       "line_end": 51,
       "line_start": 42,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py"
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -242,11 +242,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/events.py",
+      "file": "src/conservation_kernel/events.py",
       "line_end": 64,
       "line_start": 64,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/events.py:67-67"
+        "src/conservation_kernel/events.py:67-67"
       ],
       "snippet": null
     },
@@ -265,11 +265,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/events.py",
+      "file": "src/conservation_kernel/events.py",
       "line_end": 66,
       "line_start": 66,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/events.py:70-70"
+        "src/conservation_kernel/events.py:70-70"
       ],
       "snippet": null
     },
@@ -288,11 +288,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/events.py",
+      "file": "src/conservation_kernel/events.py",
       "line_end": 71,
       "line_start": 71,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/events.py:72-72"
+        "src/conservation_kernel/events.py:72-72"
       ],
       "snippet": null
     },
@@ -311,11 +311,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/events.py",
+      "file": "src/conservation_kernel/events.py",
       "line_end": 127,
       "line_start": 127,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/events.py:128-128"
+        "src/conservation_kernel/events.py:128-128"
       ],
       "snippet": null
     },
@@ -334,11 +334,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/events.py",
+      "file": "src/conservation_kernel/events.py",
       "line_end": 248,
       "line_start": 248,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/events.py:249-249"
+        "src/conservation_kernel/events.py:249-249"
       ],
       "snippet": null
     },
@@ -357,12 +357,12 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py",
+      "file": "src/conservation_kernel/experiments.py",
       "line_end": 65,
       "line_start": 65,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py:67-67",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py:68-68"
+        "src/conservation_kernel/experiments.py:67-67",
+        "src/conservation_kernel/experiments.py:68-68"
       ],
       "snippet": null
     },
@@ -381,11 +381,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py",
+      "file": "src/conservation_kernel/experiments.py",
       "line_end": 69,
       "line_start": 69,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py:70-70"
+        "src/conservation_kernel/experiments.py:70-70"
       ],
       "snippet": null
     },
@@ -404,13 +404,13 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py",
+      "file": "src/conservation_kernel/experiments.py",
       "line_end": 221,
       "line_start": 221,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py:246-246",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py:301-301",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py:326-326"
+        "src/conservation_kernel/experiments.py:246-246",
+        "src/conservation_kernel/experiments.py:301-301",
+        "src/conservation_kernel/experiments.py:326-326"
       ],
       "snippet": null
     },
@@ -429,11 +429,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py",
+      "file": "src/conservation_kernel/experiments.py",
       "line_end": 258,
       "line_start": 258,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py:276-276"
+        "src/conservation_kernel/experiments.py:276-276"
       ],
       "snippet": null
     },
@@ -452,11 +452,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py",
+      "file": "src/conservation_kernel/experiments.py",
       "line_end": 332,
       "line_start": 332,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py:338-338"
+        "src/conservation_kernel/experiments.py:338-338"
       ],
       "snippet": null
     },
@@ -475,12 +475,12 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py",
+      "file": "src/conservation_kernel/experiments.py",
       "line_end": 425,
       "line_start": 425,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py:414-414",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py:441-441"
+        "src/conservation_kernel/experiments.py:414-414",
+        "src/conservation_kernel/experiments.py:441-441"
       ],
       "snippet": null
     },
@@ -499,14 +499,14 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py",
+      "file": "src/conservation_kernel/experiments.py",
       "line_end": 459,
       "line_start": 459,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py:461-461",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py:465-465",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py:467-467",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/experiments.py:469-469"
+        "src/conservation_kernel/experiments.py:461-461",
+        "src/conservation_kernel/experiments.py:465-465",
+        "src/conservation_kernel/experiments.py:467-467",
+        "src/conservation_kernel/experiments.py:469-469"
       ],
       "snippet": null
     },
@@ -525,11 +525,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/ledger.py",
+      "file": "src/conservation_kernel/ledger.py",
       "line_end": 20,
       "line_start": 20,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/ledger.py:21-21"
+        "src/conservation_kernel/ledger.py:21-21"
       ],
       "snippet": null
     },
@@ -548,11 +548,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/ledger.py",
+      "file": "src/conservation_kernel/ledger.py",
       "line_end": 39,
       "line_start": 39,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/ledger.py:44-44"
+        "src/conservation_kernel/ledger.py:44-44"
       ],
       "snippet": null
     },
@@ -571,11 +571,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py",
+      "file": "src/conservation_kernel/model.py",
       "line_end": 185,
       "line_start": 185,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py:188-188"
+        "src/conservation_kernel/model.py:188-188"
       ],
       "snippet": null
     },
@@ -594,13 +594,13 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py",
+      "file": "src/conservation_kernel/model.py",
       "line_end": 232,
       "line_start": 232,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py:233-233",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py:234-234",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py:235-235"
+        "src/conservation_kernel/model.py:233-233",
+        "src/conservation_kernel/model.py:234-234",
+        "src/conservation_kernel/model.py:235-235"
       ],
       "snippet": null
     },
@@ -619,11 +619,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py",
+      "file": "src/conservation_kernel/model.py",
       "line_end": 236,
       "line_start": 236,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py:238-238"
+        "src/conservation_kernel/model.py:238-238"
       ],
       "snippet": null
     },
@@ -642,11 +642,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py",
+      "file": "src/conservation_kernel/model.py",
       "line_end": 237,
       "line_start": 237,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py:239-239"
+        "src/conservation_kernel/model.py:239-239"
       ],
       "snippet": null
     },
@@ -665,11 +665,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py",
+      "file": "src/conservation_kernel/model.py",
       "line_end": 313,
       "line_start": 313,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py:315-315"
+        "src/conservation_kernel/model.py:315-315"
       ],
       "snippet": null
     },
@@ -688,11 +688,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py",
+      "file": "src/conservation_kernel/model.py",
       "line_end": 333,
       "line_start": 333,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py:337-337"
+        "src/conservation_kernel/model.py:337-337"
       ],
       "snippet": null
     },
@@ -711,13 +711,13 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py",
+      "file": "src/conservation_kernel/model.py",
       "line_end": 401,
       "line_start": 401,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py:402-402",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py:403-403",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/model.py:406-406"
+        "src/conservation_kernel/model.py:402-402",
+        "src/conservation_kernel/model.py:403-403",
+        "src/conservation_kernel/model.py:406-406"
       ],
       "snippet": null
     },
@@ -736,11 +736,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/registry.py",
+      "file": "src/conservation_kernel/registry.py",
       "line_end": 19,
       "line_start": 19,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/registry.py:20-20"
+        "src/conservation_kernel/registry.py:20-20"
       ],
       "snippet": null
     },
@@ -759,11 +759,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py",
+      "file": "src/conservation_kernel/verifier.py",
       "line_end": 82,
       "line_start": 82,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py:88-88"
+        "src/conservation_kernel/verifier.py:88-88"
       ],
       "snippet": null
     },
@@ -782,11 +782,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py",
+      "file": "src/conservation_kernel/verifier.py",
       "line_end": 84,
       "line_start": 84,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py:86-86"
+        "src/conservation_kernel/verifier.py:86-86"
       ],
       "snippet": null
     },
@@ -805,11 +805,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py",
+      "file": "src/conservation_kernel/verifier.py",
       "line_end": 120,
       "line_start": 120,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py:150-150"
+        "src/conservation_kernel/verifier.py:150-150"
       ],
       "snippet": null
     },
@@ -828,11 +828,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py",
+      "file": "src/conservation_kernel/verifier.py",
       "line_end": 178,
       "line_start": 178,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py:179-179"
+        "src/conservation_kernel/verifier.py:179-179"
       ],
       "snippet": null
     },
@@ -851,12 +851,12 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py",
+      "file": "src/conservation_kernel/verifier.py",
       "line_end": 182,
       "line_start": 182,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py:186-186",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py:189-189"
+        "src/conservation_kernel/verifier.py:186-186",
+        "src/conservation_kernel/verifier.py:189-189"
       ],
       "snippet": null
     },
@@ -875,14 +875,14 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py",
+      "file": "src/conservation_kernel/verifier.py",
       "line_end": 183,
       "line_start": 183,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py:184-184",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py:185-185",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py:187-187",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py:188-188"
+        "src/conservation_kernel/verifier.py:184-184",
+        "src/conservation_kernel/verifier.py:185-185",
+        "src/conservation_kernel/verifier.py:187-187",
+        "src/conservation_kernel/verifier.py:188-188"
       ],
       "snippet": null
     },
@@ -901,11 +901,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py",
+      "file": "src/conservation_kernel/verifier.py",
       "line_end": 228,
       "line_start": 228,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py:231-231"
+        "src/conservation_kernel/verifier.py:231-231"
       ],
       "snippet": null
     },
@@ -924,11 +924,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py",
+      "file": "src/conservation_kernel/verifier.py",
       "line_end": 451,
       "line_start": 451,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/src/conservation_kernel/verifier.py:458-458"
+        "src/conservation_kernel/verifier.py:458-458"
       ],
       "snippet": null
     },
@@ -947,11 +947,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_attack_08_recursive_self_verification.py",
+      "file": "tests/test_attack_08_recursive_self_verification.py",
       "line_end": 70,
       "line_start": 70,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_attack_08_recursive_self_verification.py:96-96"
+        "tests/test_attack_08_recursive_self_verification.py:96-96"
       ],
       "snippet": null
     },
@@ -970,12 +970,12 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_experiment.py",
+      "file": "tests/test_experiment.py",
       "line_end": 24,
       "line_start": 24,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_experiment.py:25-25",
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_experiment.py:26-26"
+        "tests/test_experiment.py:25-25",
+        "tests/test_experiment.py:26-26"
       ],
       "snippet": null
     },
@@ -994,11 +994,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_model.py",
+      "file": "tests/test_model.py",
       "line_end": 13,
       "line_start": 13,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_model.py:14-14"
+        "tests/test_model.py:14-14"
       ],
       "snippet": null
     },
@@ -1017,11 +1017,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_transactional_rollback.py",
+      "file": "tests/test_transactional_rollback.py",
       "line_end": 44,
       "line_start": 44,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_transactional_rollback.py:69-69"
+        "tests/test_transactional_rollback.py:69-69"
       ],
       "snippet": null
     },
@@ -1040,11 +1040,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_transitions.py",
+      "file": "tests/test_transitions.py",
       "line_end": 80,
       "line_start": 80,
       "related_files": [
-        "/tmp/claude-1000/-home-wking53214/f7f86960-5cd3-4e63-a084-1fe153210437/scratchpad/ghost_survey/clones/Conservation_Kernel/tests/test_transitions.py:89-89"
+        "tests/test_transitions.py:89-89"
       ],
       "snippet": null
     },
@@ -1063,7 +1063,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 153,
       "line_start": 53,
       "related_files": [],
@@ -1084,7 +1084,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 384,
       "line_start": 203,
       "related_files": [],
@@ -1105,7 +1105,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 496,
       "line_start": 398,
       "related_files": [],
@@ -1126,7 +1126,7 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 223,
       "line_start": 65,
       "related_files": [],
@@ -1147,13 +1147,13 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 26,
       "line_start": 20,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py",
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py"
+        "build/lib/conservation_kernel/model.py",
+        "src/conservation_kernel/events.py",
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -1172,11 +1172,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 39,
       "line_start": 29,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py"
+        "src/conservation_kernel/events.py"
       ],
       "snippet": null
     },
@@ -1195,13 +1195,13 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 51,
       "line_start": 42,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py",
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/verifier.py"
+        "build/lib/conservation_kernel/verifier.py",
+        "src/conservation_kernel/events.py",
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -1220,11 +1220,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 77,
       "line_start": 63,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py"
+        "src/conservation_kernel/events.py"
       ],
       "snippet": null
     },
@@ -1243,11 +1243,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 87,
       "line_start": 79,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py"
+        "src/conservation_kernel/events.py"
       ],
       "snippet": null
     },
@@ -1266,11 +1266,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 102,
       "line_start": 90,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py"
+        "src/conservation_kernel/events.py"
       ],
       "snippet": null
     },
@@ -1289,11 +1289,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 134,
       "line_start": 117,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py"
+        "src/conservation_kernel/events.py"
       ],
       "snippet": null
     },
@@ -1312,11 +1312,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 147,
       "line_start": 136,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py"
+        "src/conservation_kernel/events.py"
       ],
       "snippet": null
     },
@@ -1335,11 +1335,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 165,
       "line_start": 150,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py"
+        "src/conservation_kernel/events.py"
       ],
       "snippet": null
     },
@@ -1358,11 +1358,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 194,
       "line_start": 179,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py"
+        "src/conservation_kernel/events.py"
       ],
       "snippet": null
     },
@@ -1381,11 +1381,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 206,
       "line_start": 196,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py"
+        "src/conservation_kernel/events.py"
       ],
       "snippet": null
     },
@@ -1404,11 +1404,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 223,
       "line_start": 209,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py"
+        "src/conservation_kernel/events.py"
       ],
       "snippet": null
     },
@@ -1427,11 +1427,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 256,
       "line_start": 242,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py"
+        "src/conservation_kernel/events.py"
       ],
       "snippet": null
     },
@@ -1450,11 +1450,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 273,
       "line_start": 258,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py"
+        "src/conservation_kernel/events.py"
       ],
       "snippet": null
     },
@@ -1473,11 +1473,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 295,
       "line_start": 276,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/events.py"
+        "src/conservation_kernel/events.py"
       ],
       "snippet": null
     },
@@ -1496,11 +1496,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 38,
       "line_start": 29,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/experiments.py"
+        "src/conservation_kernel/experiments.py"
       ],
       "snippet": null
     },
@@ -1519,11 +1519,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 50,
       "line_start": 41,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/experiments.py"
+        "src/conservation_kernel/experiments.py"
       ],
       "snippet": null
     },
@@ -1542,11 +1542,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 153,
       "line_start": 53,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/experiments.py"
+        "src/conservation_kernel/experiments.py"
       ],
       "snippet": null
     },
@@ -1565,11 +1565,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 165,
       "line_start": 156,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/experiments.py"
+        "src/conservation_kernel/experiments.py"
       ],
       "snippet": null
     },
@@ -1588,11 +1588,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 181,
       "line_start": 168,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/experiments.py"
+        "src/conservation_kernel/experiments.py"
       ],
       "snippet": null
     },
@@ -1611,11 +1611,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 384,
       "line_start": 203,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/experiments.py"
+        "src/conservation_kernel/experiments.py"
       ],
       "snippet": null
     },
@@ -1634,11 +1634,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 395,
       "line_start": 387,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/experiments.py"
+        "src/conservation_kernel/experiments.py"
       ],
       "snippet": null
     },
@@ -1657,11 +1657,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 496,
       "line_start": 398,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/experiments.py"
+        "src/conservation_kernel/experiments.py"
       ],
       "snippet": null
     },
@@ -1680,11 +1680,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 217,
       "line_start": 208,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/experiments.py"
+        "src/conservation_kernel/experiments.py"
       ],
       "snippet": null
     },
@@ -1703,11 +1703,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 362,
       "line_start": 349,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/experiments.py"
+        "src/conservation_kernel/experiments.py"
       ],
       "snippet": null
     },
@@ -1726,11 +1726,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 381,
       "line_start": 370,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/experiments.py"
+        "src/conservation_kernel/experiments.py"
       ],
       "snippet": null
     },
@@ -1749,11 +1749,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 474,
       "line_start": 445,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/experiments.py"
+        "src/conservation_kernel/experiments.py"
       ],
       "snippet": null
     },
@@ -1772,11 +1772,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/kernel.py",
+      "file": "build/lib/conservation_kernel/kernel.py",
       "line_end": 36,
       "line_start": 26,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/kernel.py"
+        "src/conservation_kernel/kernel.py"
       ],
       "snippet": null
     },
@@ -1795,11 +1795,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/kernel.py",
+      "file": "build/lib/conservation_kernel/kernel.py",
       "line_end": 52,
       "line_start": 41,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/kernel.py"
+        "src/conservation_kernel/kernel.py"
       ],
       "snippet": null
     },
@@ -1818,11 +1818,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/ledger.py",
+      "file": "build/lib/conservation_kernel/ledger.py",
       "line_end": 48,
       "line_start": 34,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/ledger.py"
+        "src/conservation_kernel/ledger.py"
       ],
       "snippet": null
     },
@@ -1841,11 +1841,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 60,
       "line_start": 44,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py"
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -1864,11 +1864,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 84,
       "line_start": 71,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py"
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -1887,11 +1887,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 169,
       "line_start": 162,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py"
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -1910,11 +1910,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 182,
       "line_start": 172,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py"
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -1933,11 +1933,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 214,
       "line_start": 206,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py"
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -1956,11 +1956,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 264,
       "line_start": 234,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py"
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -1979,11 +1979,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 282,
       "line_start": 266,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py"
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -2002,11 +2002,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 305,
       "line_start": 285,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py"
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -2025,11 +2025,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 348,
       "line_start": 321,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py"
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -2048,11 +2048,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 361,
       "line_start": 350,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py"
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -2071,11 +2071,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 388,
       "line_start": 372,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py"
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -2094,11 +2094,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 398,
       "line_start": 391,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py"
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -2117,11 +2117,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 433,
       "line_start": 403,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py"
+        "src/conservation_kernel/model.py"
       ],
       "snippet": null
     },
@@ -2140,11 +2140,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/reconstruction.py",
+      "file": "build/lib/conservation_kernel/reconstruction.py",
       "line_end": 30,
       "line_start": 20,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/reconstruction.py"
+        "src/conservation_kernel/reconstruction.py"
       ],
       "snippet": null
     },
@@ -2163,11 +2163,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/reconstruction.py",
+      "file": "build/lib/conservation_kernel/reconstruction.py",
       "line_end": 77,
       "line_start": 34,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/reconstruction.py"
+        "src/conservation_kernel/reconstruction.py"
       ],
       "snippet": null
     },
@@ -2186,11 +2186,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/reconstruction.py",
+      "file": "build/lib/conservation_kernel/reconstruction.py",
       "line_end": 50,
       "line_start": 40,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/reconstruction.py"
+        "src/conservation_kernel/reconstruction.py"
       ],
       "snippet": null
     },
@@ -2209,11 +2209,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/registry.py",
+      "file": "build/lib/conservation_kernel/registry.py",
       "line_end": 57,
       "line_start": 38,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/registry.py"
+        "src/conservation_kernel/registry.py"
       ],
       "snippet": null
     },
@@ -2232,11 +2232,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/registry.py",
+      "file": "build/lib/conservation_kernel/registry.py",
       "line_end": 85,
       "line_start": 65,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/registry.py"
+        "src/conservation_kernel/registry.py"
       ],
       "snippet": null
     },
@@ -2255,11 +2255,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/result.py",
+      "file": "build/lib/conservation_kernel/result.py",
       "line_end": 24,
       "line_start": 18,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/result.py"
+        "src/conservation_kernel/result.py"
       ],
       "snippet": null
     },
@@ -2278,11 +2278,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/result.py",
+      "file": "build/lib/conservation_kernel/result.py",
       "line_end": 40,
       "line_start": 34,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/result.py"
+        "src/conservation_kernel/result.py"
       ],
       "snippet": null
     },
@@ -2301,11 +2301,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/result.py",
+      "file": "build/lib/conservation_kernel/result.py",
       "line_end": 68,
       "line_start": 58,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/result.py"
+        "src/conservation_kernel/result.py"
       ],
       "snippet": null
     },
@@ -2324,11 +2324,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 223,
       "line_start": 65,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/verifier.py"
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -2347,11 +2347,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 231,
       "line_start": 225,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/verifier.py"
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -2370,11 +2370,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 243,
       "line_start": 233,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/verifier.py"
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -2393,11 +2393,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 261,
       "line_start": 245,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/verifier.py"
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -2416,11 +2416,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 314,
       "line_start": 263,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/verifier.py"
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -2439,11 +2439,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 347,
       "line_start": 316,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/verifier.py"
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -2462,11 +2462,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 360,
       "line_start": 349,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/verifier.py"
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -2485,11 +2485,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 372,
       "line_start": 362,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/verifier.py"
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -2508,11 +2508,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 398,
       "line_start": 374,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/verifier.py"
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -2531,11 +2531,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 419,
       "line_start": 400,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/verifier.py"
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -2554,11 +2554,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 437,
       "line_start": 421,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/verifier.py"
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -2577,11 +2577,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 462,
       "line_start": 444,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/verifier.py"
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -2600,11 +2600,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 478,
       "line_start": 464,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/verifier.py"
+        "src/conservation_kernel/verifier.py"
       ],
       "snippet": null
     },
@@ -2623,11 +2623,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 64,
       "line_start": 64,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py:67-67"
+        "build/lib/conservation_kernel/events.py:67-67"
       ],
       "snippet": null
     },
@@ -2646,11 +2646,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 66,
       "line_start": 66,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py:70-70"
+        "build/lib/conservation_kernel/events.py:70-70"
       ],
       "snippet": null
     },
@@ -2669,11 +2669,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 71,
       "line_start": 71,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py:72-72"
+        "build/lib/conservation_kernel/events.py:72-72"
       ],
       "snippet": null
     },
@@ -2692,11 +2692,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 127,
       "line_start": 127,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py:128-128"
+        "build/lib/conservation_kernel/events.py:128-128"
       ],
       "snippet": null
     },
@@ -2715,11 +2715,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py",
+      "file": "build/lib/conservation_kernel/events.py",
       "line_end": 248,
       "line_start": 248,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/events.py:249-249"
+        "build/lib/conservation_kernel/events.py:249-249"
       ],
       "snippet": null
     },
@@ -2738,12 +2738,12 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 65,
       "line_start": 65,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py:67-67",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py:68-68"
+        "build/lib/conservation_kernel/experiments.py:67-67",
+        "build/lib/conservation_kernel/experiments.py:68-68"
       ],
       "snippet": null
     },
@@ -2762,11 +2762,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 69,
       "line_start": 69,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py:70-70"
+        "build/lib/conservation_kernel/experiments.py:70-70"
       ],
       "snippet": null
     },
@@ -2785,13 +2785,13 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 221,
       "line_start": 221,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py:246-246",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py:301-301",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py:326-326"
+        "build/lib/conservation_kernel/experiments.py:246-246",
+        "build/lib/conservation_kernel/experiments.py:301-301",
+        "build/lib/conservation_kernel/experiments.py:326-326"
       ],
       "snippet": null
     },
@@ -2810,11 +2810,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 258,
       "line_start": 258,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py:276-276"
+        "build/lib/conservation_kernel/experiments.py:276-276"
       ],
       "snippet": null
     },
@@ -2833,11 +2833,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 332,
       "line_start": 332,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py:338-338"
+        "build/lib/conservation_kernel/experiments.py:338-338"
       ],
       "snippet": null
     },
@@ -2856,12 +2856,12 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 425,
       "line_start": 425,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py:414-414",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py:441-441"
+        "build/lib/conservation_kernel/experiments.py:414-414",
+        "build/lib/conservation_kernel/experiments.py:441-441"
       ],
       "snippet": null
     },
@@ -2880,14 +2880,14 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py",
+      "file": "build/lib/conservation_kernel/experiments.py",
       "line_end": 459,
       "line_start": 459,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py:461-461",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py:465-465",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py:467-467",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/experiments.py:469-469"
+        "build/lib/conservation_kernel/experiments.py:461-461",
+        "build/lib/conservation_kernel/experiments.py:465-465",
+        "build/lib/conservation_kernel/experiments.py:467-467",
+        "build/lib/conservation_kernel/experiments.py:469-469"
       ],
       "snippet": null
     },
@@ -2906,11 +2906,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/ledger.py",
+      "file": "build/lib/conservation_kernel/ledger.py",
       "line_end": 20,
       "line_start": 20,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/ledger.py:21-21"
+        "build/lib/conservation_kernel/ledger.py:21-21"
       ],
       "snippet": null
     },
@@ -2929,11 +2929,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/ledger.py",
+      "file": "build/lib/conservation_kernel/ledger.py",
       "line_end": 39,
       "line_start": 39,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/ledger.py:44-44"
+        "build/lib/conservation_kernel/ledger.py:44-44"
       ],
       "snippet": null
     },
@@ -2952,11 +2952,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 192,
       "line_start": 192,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py:195-195"
+        "build/lib/conservation_kernel/model.py:195-195"
       ],
       "snippet": null
     },
@@ -2975,13 +2975,13 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 239,
       "line_start": 239,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py:240-240",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py:241-241",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py:242-242"
+        "build/lib/conservation_kernel/model.py:240-240",
+        "build/lib/conservation_kernel/model.py:241-241",
+        "build/lib/conservation_kernel/model.py:242-242"
       ],
       "snippet": null
     },
@@ -3000,11 +3000,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 243,
       "line_start": 243,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py:245-245"
+        "build/lib/conservation_kernel/model.py:245-245"
       ],
       "snippet": null
     },
@@ -3023,11 +3023,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 244,
       "line_start": 244,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py:246-246"
+        "build/lib/conservation_kernel/model.py:246-246"
       ],
       "snippet": null
     },
@@ -3046,11 +3046,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 322,
       "line_start": 322,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py:324-324"
+        "build/lib/conservation_kernel/model.py:324-324"
       ],
       "snippet": null
     },
@@ -3069,11 +3069,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 342,
       "line_start": 342,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py:346-346"
+        "build/lib/conservation_kernel/model.py:346-346"
       ],
       "snippet": null
     },
@@ -3092,13 +3092,13 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py",
+      "file": "build/lib/conservation_kernel/model.py",
       "line_end": 410,
       "line_start": 410,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py:411-411",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py:412-412",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/model.py:415-415"
+        "build/lib/conservation_kernel/model.py:411-411",
+        "build/lib/conservation_kernel/model.py:412-412",
+        "build/lib/conservation_kernel/model.py:415-415"
       ],
       "snippet": null
     },
@@ -3117,11 +3117,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/registry.py",
+      "file": "build/lib/conservation_kernel/registry.py",
       "line_end": 19,
       "line_start": 19,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/registry.py:20-20"
+        "build/lib/conservation_kernel/registry.py:20-20"
       ],
       "snippet": null
     },
@@ -3140,11 +3140,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 82,
       "line_start": 82,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py:88-88"
+        "build/lib/conservation_kernel/verifier.py:88-88"
       ],
       "snippet": null
     },
@@ -3163,11 +3163,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 84,
       "line_start": 84,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py:86-86"
+        "build/lib/conservation_kernel/verifier.py:86-86"
       ],
       "snippet": null
     },
@@ -3186,11 +3186,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 120,
       "line_start": 120,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py:150-150"
+        "build/lib/conservation_kernel/verifier.py:150-150"
       ],
       "snippet": null
     },
@@ -3209,11 +3209,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 178,
       "line_start": 178,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py:179-179"
+        "build/lib/conservation_kernel/verifier.py:179-179"
       ],
       "snippet": null
     },
@@ -3232,12 +3232,12 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 182,
       "line_start": 182,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py:186-186",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py:189-189"
+        "build/lib/conservation_kernel/verifier.py:186-186",
+        "build/lib/conservation_kernel/verifier.py:189-189"
       ],
       "snippet": null
     },
@@ -3256,14 +3256,14 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 183,
       "line_start": 183,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py:184-184",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py:185-185",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py:187-187",
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py:188-188"
+        "build/lib/conservation_kernel/verifier.py:184-184",
+        "build/lib/conservation_kernel/verifier.py:185-185",
+        "build/lib/conservation_kernel/verifier.py:187-187",
+        "build/lib/conservation_kernel/verifier.py:188-188"
       ],
       "snippet": null
     },
@@ -3282,11 +3282,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 228,
       "line_start": 228,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py:231-231"
+        "build/lib/conservation_kernel/verifier.py:231-231"
       ],
       "snippet": null
     },
@@ -3305,11 +3305,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py",
+      "file": "build/lib/conservation_kernel/verifier.py",
       "line_end": 451,
       "line_start": 451,
       "related_files": [
-        "/home/wking53214/conservation_kernel/build/lib/conservation_kernel/verifier.py:458-458"
+        "build/lib/conservation_kernel/verifier.py:458-458"
       ],
       "snippet": null
     },
@@ -3328,11 +3328,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py",
+      "file": "src/conservation_kernel/model.py",
       "line_end": 192,
       "line_start": 192,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py:195-195"
+        "src/conservation_kernel/model.py:195-195"
       ],
       "snippet": null
     },
@@ -3351,13 +3351,13 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py",
+      "file": "src/conservation_kernel/model.py",
       "line_end": 239,
       "line_start": 239,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py:240-240",
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py:241-241",
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py:242-242"
+        "src/conservation_kernel/model.py:240-240",
+        "src/conservation_kernel/model.py:241-241",
+        "src/conservation_kernel/model.py:242-242"
       ],
       "snippet": null
     },
@@ -3376,11 +3376,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py",
+      "file": "src/conservation_kernel/model.py",
       "line_end": 243,
       "line_start": 243,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py:245-245"
+        "src/conservation_kernel/model.py:245-245"
       ],
       "snippet": null
     },
@@ -3399,11 +3399,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py",
+      "file": "src/conservation_kernel/model.py",
       "line_end": 244,
       "line_start": 244,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py:246-246"
+        "src/conservation_kernel/model.py:246-246"
       ],
       "snippet": null
     },
@@ -3422,11 +3422,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py",
+      "file": "src/conservation_kernel/model.py",
       "line_end": 322,
       "line_start": 322,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py:324-324"
+        "src/conservation_kernel/model.py:324-324"
       ],
       "snippet": null
     },
@@ -3445,11 +3445,11 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py",
+      "file": "src/conservation_kernel/model.py",
       "line_end": 342,
       "line_start": 342,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py:346-346"
+        "src/conservation_kernel/model.py:346-346"
       ],
       "snippet": null
     },
@@ -3468,13 +3468,13 @@
     "disposition": null,
     "disposition_note": "",
     "evidence": {
-      "file": "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py",
+      "file": "src/conservation_kernel/model.py",
       "line_end": 410,
       "line_start": 410,
       "related_files": [
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py:411-411",
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py:412-412",
-        "/home/wking53214/conservation_kernel/src/conservation_kernel/model.py:415-415"
+        "src/conservation_kernel/model.py:411-411",
+        "src/conservation_kernel/model.py:412-412",
+        "src/conservation_kernel/model.py:415-415"
       ],
       "snippet": null
     },
