@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **Breaking:** a record that names the same source text (`detail["source_sha256"]`) as the support it would verify no
+  longer counts as independent verification, whatever its `independent` flag says: a copy is the same source under
+  another id. Records that name no source text are judged as before, and two records both marked independent are not
+  compared with each other. A snapshot holding a promotion that rested on such a copy fails to restore while `reverify`
+  is on (the default).
+
 - **Breaking:** an unsupported claim can no longer reach `INFERENCE` or `ESTIMATED` by a detour. Only `UNKNOWN ->
   INFERENCE` was checked, so `UNKNOWN -> ESTIMATED -> INFERENCE` was accepted with no evidence and no approval (measured
   2026-12-17), and so was deriving a new `INFERENCE` from an `UNKNOWN` parent. Entering either status from `UNKNOWN`,

@@ -301,8 +301,20 @@ class EvidenceRegistry:
                 continue
             if independent is not None and item.independent is not independent:
                 continue
+            if independent is True and self._is_a_copy_of_what_it_checks(item, subject_ids):
+                continue
             return True
         return False
+
+    def _is_a_copy_of_what_it_checks(self, item: EvidenceRecord, subject_ids: set[str]) -> bool:
+        """Whether `item` names the same source text (`detail["source_sha256"]`) as support it would be independent of.
+        A copy is that source again under another id, whatever its provider says. Withdrawn support still counts: taking
+        the original away does not make its copy a second source. A record that names no text is not judged."""
+        mark = item.detail.get("source_sha256")
+        if not mark:
+            return False
+        return any(other.detail.get("source_sha256") == mark and not other.independent and other.subject_id in subject_ids
+                   for other in self._evidence.values())
 
     def inactive_refs(self, refs: tuple[str, ...] | list[str]) -> tuple[str, ...]:
         return tuple(ref for ref in refs if ref in self._evidence and not self._evidence[ref].active)
